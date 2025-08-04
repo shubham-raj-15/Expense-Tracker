@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Expense Tracker</h2>
+    <form action="addExpense" method="POST">
+        <input type="text" name="description" placeholder="Description" required>
+        <input type="number" name="amount" step="0.01" placeholder="Amount" required>
+        <input type="date" name="date" required>
+        <button type="submit">Add Expense</button>
+    </form>
+    <br>
+    <form action="viewExpenses" method="GET">
+        <button type="submit">View Expenses</button>
+    </form>
+</body>
+</html>
